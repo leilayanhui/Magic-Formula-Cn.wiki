@@ -1,4 +1,5 @@
-# Database
+# 类和函数
+## Database
 简单写了点，大家可以一起添加
 
 ```
@@ -24,7 +25,7 @@ class Magic(db.Model):
 ```
 
 
-# Web
+## Web
 ```
 class RegisterForm(FlaskForm):
     '''用户注册表单'''

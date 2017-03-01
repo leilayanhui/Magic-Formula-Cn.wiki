@@ -50,8 +50,20 @@ class User(db.Model):
 class Origin(db.Model):
 '''原始数据表'''
     __tablename__ = 'origin'
-    id
-    待添加
+    id = db.Column
+    code(证券代码) = db.Column
+    name(证券名称) = db.Column
+    industry(所属行业) = db.Column
+    cash(货币资金) = db.Column
+    tradingfa(交易性金融资产) = db.Column
+    fixedassets(固定资产) = db.Column
+    stborr(短期借款) = db.Column
+    ltborr(长期借款) = db.Column
+    bondPayable(应付债券) = db.Column
+    totals(总股本) = db.Column
+    close(收盘价) = db.Column
+    nincome(净利润) = db.Column
+    incometax(所得税) = db.Column
 
 
 class Magic(db.Model):

@@ -44,7 +44,7 @@ class User(db.Model):
     __tablename__ = 'users'
     id = 
     username = 
-    password = 
+    password_hash = 
 
 
 class Origin(db.Model):

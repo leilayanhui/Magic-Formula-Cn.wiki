@@ -69,7 +69,15 @@ class Origin(db.Model):
 class Magic(db.Model):
 '''神奇公式数据表'''
     __tablename__ = 'magic'
-    待添加
+    id = db.Column
+    code(证券代码) = db.Column
+    name(证券名称) = db.Column
+    industry(所属行业) = db.Column
+    recapital(投资回报率) = db.Column
+    recapital_rank(投资回报率排名) = db.Column
+    earnyield(收益率) = db.Column
+    earnyield_rank(收益率排名) = db.Column
+    magic_rank(综合排名) = db.Column
 ```
 
 

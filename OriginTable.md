@@ -1,3 +1,4 @@
+```
 class Origin(db.Model):
 '''原始数据表'''
     __tablename__ = 'origin'
@@ -29,3 +30,4 @@ class Origin(db.Model):
     totals = # 总股本，另找
     close = # 收盘价，另找
     marketValue = # 总市值，另找
+```
